@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New User - User Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/user">All Users</a>
+        <a href="/user/new">Add User</a>
+    </nav>
+    <div class="container">
+        <h1>Add New User</h1>
+        <form action="/user" method="post">
+            <label for="id" style="display: block; margin-bottom: 5px; font-weight: 500;">User ID:</label>
+            <input type="text" name="id" id="id" placeholder="Enter your ID" required>
+            
+            <label for="username" style="display: block; margin-bottom: 5px; font-weight: 500;">Username:</label>
+            <input type="text" name="username" id="username" placeholder="Enter your username" required>
+            
+            <label for="email" style="display: block; margin-bottom: 5px; font-weight: 500;">Email:</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+            
+            <label for="password" style="display: block; margin-bottom: 5px; font-weight: 500;">Password:</label>
+            <input type="password" name="password" id="password" placeholder="Enter your password" required>
+            
+            <div style="margin-top: 20px;">
+                <button type="submit">Add User</button>
+                <a href="/user" style="margin-left: 10px; color: var(--text-light); text-decoration: none;">Cancel</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - User Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/user">All Users</a>
+        <a href="/user/new">Add User</a>
+    </nav>
+    <div class="container">
+        <div class="home-container">
+            <h2>The total number of users are: <span style="color: var(--primary-color);"><%=count%></span></h2>
+            <form action="/user" method="get" style="display: inline-block; box-shadow: none; padding: 0;">
+                <button type="submit">Join us Today!</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Users - User Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/user">All Users</a>
+        <a href="/user/new">Add User</a>
+    </nav>
+    <div class="container">
+        <h1>All Users</h1>
+        <table>
+            <caption>Here we have all the users</caption>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% for( user of allUser ) { %>
+                <tr>
+                    <td><%=user.id%></td>
+                    <td><%=user.username%></td>
+                    <td><%=user.email%></td>
+                    <td>
+                        <form action="/user/<%=user.id%>/edit" method="GET" style="display: inline-block; margin-right: 10px; box-shadow: none; padding: 0;">
+                            <button type="submit" style="padding: 8px 16px; font-size: 0.9rem;">Edit</button>
+                        </form>
+                        <form action="/user/<%=user.id%>/delete" method="GET" style="display: inline-block; box-shadow: none; padding: 0;">
+                            <button type="submit" class="btn-danger" style="padding: 8px 16px; font-size: 0.9rem;">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+                <% } %>
+            </tbody>
+        </table>
+        <div class="mt-20">
+            <form action="/user/new" method="get" style="display: inline-block; box-shadow: none; padding: 0;">
+                <button type="submit">Add New User</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete User - User Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/user">All Users</a>
+        <a href="/user/new">Add User</a>
+    </nav>
+    <div class="container">
+        <div class="alert alert-error">
+            <h2 style="margin-bottom: 10px;">⚠️ Warning: Delete User</h2>
+            <p>You are about to delete user: <strong><%=user.email%></strong></p>
+            <p style="margin-top: 10px;">This action cannot be undone. Please enter the password to confirm.</p>
+        </div>
+        <form action="/user/<%=user.id%>?_method=DELETE" method="post">
+            <label for="password" style="display: block; margin-bottom: 5px; font-weight: 500;">Password (for verification):</label>
+            <input type="password" name="password" id="password" placeholder="Enter password to confirm deletion" required>
+            
+            <div style="margin-top: 20px;">
+                <button type="submit" class="btn-danger">Delete User</button>
+                <a href="/user" style="margin-left: 10px; color: var(--text-light); text-decoration: none;">Cancel</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

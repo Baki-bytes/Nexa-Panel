@@ -1,0 +1,28 @@
+{
+  "name": "nexa-panel",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "ejs",
+    "user-management",
+    "crud"
+  ],
+  "author": "Aaditya Goel[Baki-bytes]",
+  "license": "ISC",
+  "description": "A modern user management system built with Node.js, Express, EJS, and MySQL",
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "method-override": "^3.0.0",
+    "mysql2": "^3.15.3"
+  }
+}

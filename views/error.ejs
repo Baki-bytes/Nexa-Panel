@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error - User Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/user">All Users</a>
+        <a href="/user/new">Add User</a>
+    </nav>
+    <div class="container">
+        <div class="card text-center">
+            <h1 style="color: var(--danger-color); font-size: 4rem; margin-bottom: 20px;">
+                <%= statusCode || 'Error' %>
+            </h1>
+            <h2 style="margin-bottom: 20px;"><%= message || 'An error occurred' %></h2>
+            <div class="mt-40">
+                <a href="/" class="btn">Go to Home</a>
+                <a href="/user" class="btn" style="margin-left: 10px;">View All Users</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
